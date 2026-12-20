@@ -1,0 +1,59 @@
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.item {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+  margin-bottom: 15px;
+}
+
+.title {
+  margin: 0;
+  font-size: 28px;
+  color: #333;
+}
+
+.tag {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 20px;
+  background-color: #e0e0e0;
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.content {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0 0 20px;
+}
+
+.date {
+  color: #999;
+  font-size: 14px;
+  margin: 0;
+}
+
+.message {
+  text-align: center;
+  font-size: 18px;
+  color: #666;
+  padding: 40px;
+}
+
+.error {
+  text-align: center;
+  font-size: 18px;
+  color: #e74c3c;
+  padding: 40px;
+}
