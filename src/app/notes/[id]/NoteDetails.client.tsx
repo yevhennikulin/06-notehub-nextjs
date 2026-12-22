@@ -7,7 +7,7 @@ import css from "./NoteDetails.module.css";
 
 export default function NoteDetailsClient() {
   const params = useParams();
-  const id = Number(params.id);
+  const id = params.id as string;
 
   const {
     data: note,

@@ -59,7 +59,7 @@ export default function NotesClient() {
     createMutation.mutate(note);
   };
 
-  const handleDelete = (id: number) => {
+  const handleDelete = (id: string) => {
     deleteMutation.mutate(id);
   };
 
