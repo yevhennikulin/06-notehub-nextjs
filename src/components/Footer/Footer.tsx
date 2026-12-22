@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className={css.footer}>
       <p>© {new Date().getFullYear()}</p>
       <p>
-        Developer: <a href="mailto:dev@example.com">Student</a>
+        Developer: <a href="mailto:nikulinevg@gmail.com">Нікулін Євген</a>
       </p>
     </footer>
   );
